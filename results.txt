@@ -1,0 +1,175 @@
+
+
+test.py
+----------
+Torch version: 2.15.0+cu134
+Device used: cuda
+Number of images in the training set: 35288
+Number of images in the validation set 3921
+Number of images in the test set: 12630
+Shape of a batch of images: torch.Size([64, 3, 32, 32])
+Shape of a batch of labels: torch.Size([64])
+
+Training the image classifier model
+
+Epoch: 1
+Trainig loss: 2.0485 || Training accuracy: 46.96%
+Validation loss 0.8766 || Validation accuracy: 80.01%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 2
+Trainig loss: 0.9552 || Training accuracy: 72.56%
+Validation loss 0.3471 || Validation accuracy: 92.45%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 3
+Trainig loss: 0.6266 || Training accuracy: 81.36%
+Validation loss 0.1691 || Validation accuracy: 96.76%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 4
+Trainig loss: 0.4924 || Training accuracy: 84.70%
+Validation loss 0.0930 || Validation accuracy: 98.34%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 5
+Trainig loss: 0.4196 || Training accuracy: 86.77%
+Validation loss 0.0694 || Validation accuracy: 98.85%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 6
+Trainig loss: 0.3682 || Training accuracy: 88.14%
+Validation loss 0.0515 || Validation accuracy: 99.21%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 7
+Trainig loss: 0.3318 || Training accuracy: 89.12%
+Validation loss 0.0484 || Validation accuracy: 98.83%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 8
+Trainig loss: 0.3093 || Training accuracy: 89.74%
+Validation loss 0.0440 || Validation accuracy: 98.90%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: best_model.pth
+
+Epoch: 9
+Trainig loss: 0.2924 || Training accuracy: 90.37%
+Validation loss 0.0461 || Validation accuracy: 98.93%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 1
+
+Epoch: 10
+Trainig loss: 0.2828 || Training accuracy: 90.49%
+Validation loss 0.0465 || Validation accuracy: 98.88%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 2
+The image classifer model is trained
+
+Best model has been loaded
+Test accuracy: 96.54%
+
+FGSM attack evaluation
+Epsilon: 0 || Adverserial accuracy: 96.54%
+Epsilon: 0.05 || Adverserial accuracy: 26.64%
+Epsilon: 0.1 || Adverserial accuracy: 12.38%
+Epsilon: 0.15 || Adverserial accuracy: 7.84%
+Epsilon: 0.2 || Adverserial accuracy: 5.23%
+
+Script execution time: 96.53 seconds
+
+*************************************************************
+
+adv_examples.py
+-------------------
+Torch version: 2.15.0+cu134
+Device used: cuda
+Number of images in the training set: 35288
+Number of images in the validation set 3921
+Number of images in the test set: 12630
+Shape of a batch of images: torch.Size([64, 3, 32, 32])
+Shape of a batch of labels: torch.Size([64])
+
+Training the image classifier model
+
+Epoch: 1
+Trainig loss: 3.0301 || Training accuracy: 23.65%
+Validation loss 1.7555 || Validation accuracy: 50.24%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 2
+Trainig loss: 1.7671 || Training accuracy: 55.43%
+Validation loss 0.8769 || Validation accuracy: 77.00%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 3
+Trainig loss: 1.2566 || Training accuracy: 67.38%
+Validation loss 0.6373 || Validation accuracy: 83.52%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 4
+Trainig loss: 1.1935 || Training accuracy: 69.81%
+Validation loss 0.7447 || Validation accuracy: 76.59%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 1
+
+Epoch: 5
+Trainig loss: 1.3163 || Training accuracy: 66.66%
+Validation loss 0.7242 || Validation accuracy: 78.70%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 2
+
+Epoch: 6
+Trainig loss: 1.2216 || Training accuracy: 69.77%
+Validation loss 0.6265 || Validation accuracy: 83.65%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 7
+Trainig loss: 1.0860 || Training accuracy: 73.69%
+Validation loss 0.4198 || Validation accuracy: 87.68%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 8
+Trainig loss: 1.0357 || Training accuracy: 75.17%
+Validation loss 0.4606 || Validation accuracy: 86.84%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 1
+
+Epoch: 9
+Trainig loss: 1.0632 || Training accuracy: 75.44%
+Validation loss 0.3590 || Validation accuracy: 90.41%
+
+Validation loss decreased. Early stopping counter is 0. Saving the model: adversarial_best_model.pth
+
+Epoch: 10
+Trainig loss: 1.0063 || Training accuracy: 76.66%
+Validation loss 0.3645 || Validation accuracy: 89.49%
+
+Validation loss did not decrease. Incrementing the early stopping counter to: 1
+The image classifer model is trained
+
+Best model has been loaded
+
+Test set evaluation
+Clean test accuracy: 87.09%
+
+FGSM test evaluation
+Epsilon: 0 || FGSM test accuracy: 87.09%
+Epsilon: 0.05 || FGSM test accuracy: 76.05%
+Epsilon: 0.1 || FGSM test accuracy: 44.47%
+Epsilon: 0.15 || FGSM test accuracy: 29.60%
+Epsilon: 0.2 || FGSM test accuracy: 21.39%
+
+Script execution time: 155.23 seconds
